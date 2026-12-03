@@ -1,5 +1,5 @@
 export const DADOS_MERCADO = {
-    "atualizacao": "02/12/2026 05:28",
+    "atualizacao": "03/12/2026 09:53",
     "raias": {
         "boi": {},
         "soja": {},
